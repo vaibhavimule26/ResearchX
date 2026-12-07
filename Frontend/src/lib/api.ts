@@ -731,6 +731,8 @@ export interface ResearchPaper {
   key_contribution?: string;
   pdf_url?: string;
   url?: string;
+  doi?: string;
+  filename?: string;
   tags?: string[];
   search_corrected_query?: string;
   search_original_query?: string;
